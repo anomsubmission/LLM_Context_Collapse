@@ -22,7 +22,10 @@ def main(argv=None):
  commands=[([sys.executable,str(ROOT/x)],ROOT) for x in ['revision/final_integration/generate_final_behavioral_panel.py','revision/final_integration/generate_final_supplement.py']]
  commands += [([sys.executable,'-m','cliff.revision_mechanism_figure'],ROOT/'code'),([sys.executable,str(ROOT/'revision/final_integration/finalize_mechanistic_legend.py')],ROOT)]
  for command,cwd in commands:subprocess.run(command,cwd=cwd,env=env,check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
- paths=set();labels={};refs={}
+ figure_paths=[]
+ for i,source in enumerate(['figures/revision/final_behavioral_panel.pdf','figures/revision/final_mechanistic_readouts.pdf','code/publication/generated/regional_tradeoffs.pdf'],1):
+  target=ROOT/f'Figure {i}.pdf';shutil.copyfile(ROOT/source,target);figure_paths.append(target)
+ paths=set(figure_paths);labels={};refs={}
  def visit(path,seen):
   if path in seen:return ''
   seen.add(path);paths.add(path);text=re.sub(r'(?m)(?<!\\)%.*','',path.read_text())

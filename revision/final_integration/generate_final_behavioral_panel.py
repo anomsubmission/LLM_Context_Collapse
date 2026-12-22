@@ -173,8 +173,6 @@ def main():
         ax.set_xticks(x); ax.set_xticklabels(KS)
         ax.set_xlabel('$K$ (demonstrations)'); ax.set_ylabel('Test accuracy')
         ax.set_ylim(.20, 1)
-    fig.text(.5, -.025, 'Bars: min–max over 3 hosted / 5 self-hosted runs; ±1 SD over 10 DeepSeek runs. '
-             'Evaluation-run variability, not query or training confidence intervals.', ha='center', fontsize=8)
     source_hashes = {str(p.relative_to(PAPER)): digest(p) for p in sorted(SOURCES | {SOURCE})}
     nchecks = verify_against_original()
     for ext in ['pdf', 'png']:

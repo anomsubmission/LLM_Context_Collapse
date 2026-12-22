@@ -127,5 +127,5 @@
   "other_panels": "exact archived per-layer arrays; no smoothing or fabricated uncertainty",
   "scientific_evidence": "descriptive archived plots only; does not establish causal localization",
   "uncertainty": "unavailable from these archived arrays; new raw/tuned-lens experiments remain required",
-  "output_sha256": "4c0befc616141b6447bb8f61eb498b043cc9d3a20544242616452f9a3f1ac70e"
+  "output_sha256": "db56801569b201d4bd55eca18e2b12990e1d33e754049477dbccd64959164274"
 }

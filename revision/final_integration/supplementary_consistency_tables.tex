@@ -1,11 +1,10 @@
-% Final descriptive protocol tables; numerical cells retained from generated source tables.
-\begingroup\color{blue}
+\begingroup
 \begin{table}[t]
 \centering
-\color{blue}
-\caption{\textcolor{blue}{\textbf{Calibration protocols for the selected regional results.} All rows calibrate on ag\_news. Counts are recorded calibration examples and queries per evaluation draw. Draw counts are early/mid/late; -- denotes an unreported region. These are evaluation draws, not verified independently trained adapters. The descriptive panel uses whole-sequence language-model loss and nominal regions. Independently trained adapters with verified masks, optimizer updates and module targets are reported in Note~8.}}
+
+\caption{\textbf{Calibration protocols for the selected regional results.} All rows calibrate on ag\_news. Counts are recorded calibration examples and queries per evaluation draw. Draw counts are early/mid/late; -- denotes an unreported region. These are evaluation draws, not verified independently trained adapters. The descriptive panel uses whole-sequence language-model loss and nominal regions. Independently trained adapters with verified masks, optimizer updates and module targets are reported in Note~8.}
 \label{stab:protocols}
-\footnotesize\color{blue}
+\footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{lrrrrr}
 \toprule
@@ -21,13 +20,13 @@ InternLM2.5-7B & 64 & 100 & 100 & 64 & 3/3/3 \\
 \end{table}
 \endgroup
 
-\begingroup\color{blue}
+\begingroup
 \begin{table}[t]
 \centering
-\color{blue}
-\caption{\textcolor{blue}{\textbf{Invalid output for every reported cell of Tables~\ref{stab:region} and~\ref{stab:crossfamily}.} Entries are the percentage invalid before $\to$ after adaptation at the selected $K$, pooling evaluation draws. $N$ gives the early/mid/late query--draw denominators; repeated queries across draws are not independent samples. -- denotes an unreported region. Total accuracy counts invalid output as incorrect; conditional accuracy has a selected denominator and does not remove that bias.}}
+
+\caption{\textbf{Invalid output for every reported cell of Tables~\ref{stab:region} and~\ref{stab:crossfamily}.} Entries are the percentage invalid before $\to$ after adaptation at the selected $K$, pooling evaluation draws. $N$ gives the early/mid/late query--draw denominators; repeated queries across draws are not independent samples. -- denotes an unreported region. Total accuracy counts invalid output as incorrect; conditional accuracy has a selected denominator and does not remove that bias.}
 \label{stab:validity}
-\footnotesize\color{blue}
+\footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{lrlrrr}
 \toprule
@@ -46,14 +45,14 @@ InternLM2.5-7B / ag\_news & 64 & 300/300/300 & $0.3\to 0.7$ & $0.3\to 0.3$ & $0.
 \endgroup
 
 \begin{table}[t]
-\centering\color{blue}
-\caption{\textcolor{blue}{\textbf{Recovery, zero-shot change and specificity for selected regional cells.}
+\centering
+\caption{\textbf{Recovery, zero-shot change and specificity for selected regional cells.}
 All values are descriptive evaluation-draw means. $R$ is the change at selected K,
 $R(0)$ is the zero-shot change and $S=R-R(0)$. Positive S does not establish preservation.
 The SST2 late row reports total-accuracy change from entirely invalid outputs, not a
 semantic effect. The final row is the additional nominal four-block counterexample.
 Nominal targets and evaluation draws define the scope of this descriptive panel; protocol
-and invalidity counts are in Tables~\ref{stab:protocols} and~\ref{stab:validity}.}}
+and invalidity counts are in Tables~\ref{stab:protocols} and~\ref{stab:validity}.}
 \label{stab:components}
 \footnotesize
 \begin{adjustbox}{max width=\textwidth}

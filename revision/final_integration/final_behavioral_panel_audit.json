@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "created_utc": "2026-11-21T11:58:09.955259+00:00",
+  "created_utc": "2026-12-22T19:31:24.478587+00:00",
   "source_hashes_before_and_after_match": {
     "code/cliff/figures.py": "5a57e425bd5eef05c2696007d369b1327bee9b1fc8b211f754640cc1c86a44a7",
     "code/results/exp1a_complete.csv": "fc8b1538c0fa3313c2714dbf201775619ec0242c047bf27bafcdb77f89652325",
@@ -12,7 +12,7 @@
     "code/results/hosted_sweeps/recipe_difference_qwen3_32b.json": "d95988d369d3bc2aa9162453bd698f20d6c9be0ae8e8e525c02b2793de12c5f4",
     "code/results/interventions/remove_llama32_3b_early_t6_results.json": "72a02605038a3d97ae3322b9319ffa00b0e5b7db93a22ad8f259ebbacaf4a5bb"
   },
-  "generator_sha256": "bed2f1f89ab2eec8c5530a18637c4676fbedec9cee2ff1b8e486b7e7d032c8d7",
+  "generator_sha256": "180caad4bdbe2a11777e96a79729bbf6efd1f7b50723fb37517652faeff5032f",
   "plotted_rows": 107,
   "independent_loader_mean_and_raw_range_checks": 428,
   "source_series_identical_to_original_figure1": true,
@@ -25,7 +25,7 @@
   "no_new_experiments_or_original_file_changes": true,
   "new_artifacts": {
     "revision/final_integration/final_behavioral_panel_plotted_cells.csv": "df2b62f4e06a577ae9911f835a61608075c52b10eb1f5987a281b02e7e1b769b",
-    "figures/revision/final_behavioral_panel.pdf": "54ff393de235a88582761c9a87a93a53485bc929dee256f92d816cfd6b31151a",
-    "figures/revision/final_behavioral_panel.png": "7d2548c4188d649534c01c44f91af97bc85f6ecf3c8ffe8db15d1bf3af89a447"
+    "figures/revision/final_behavioral_panel.pdf": "139846c98e2d58356a554452fb4763155164c0acfc155123a0aa670e5ff40c1a",
+    "figures/revision/final_behavioral_panel.png": "93993381648985b175348c9865e696e331993b8e1fe794144d85755f0fa49fad"
   }
 }

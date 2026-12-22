@@ -15,6 +15,11 @@ python -m unittest publication.test_integrity
 Add `--compile` to rebuild the paper and supplement with Tectonic. See
 [the analysis README](code/README.md) for protocols, limits and data provenance.
 The current main sources are `article_cac.tex` and `supplementary_ncs.tex`.
+The main manuscript groups its figure captions at the end. The rebuild also
+exports `Figure 1.pdf`, `Figure 2.pdf` and `Figure 3.pdf`, each containing one
+complete figure without an embedded manuscript caption. Version 2.0.2 updates
+production formatting and legend definitions; the scientific measurements and
+658 validated estimates/confidence intervals are unchanged.
 
 For model execution, [the runtime guide](runtime/README.md) provides the exact
 scientific source subset, registered inputs, technical pilots and isolated

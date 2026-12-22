@@ -183,7 +183,7 @@ def compare(reference,actual,keys):
 
 def tex_table(caption,label,headers,rs,align=None):
  align=align or ('l'+'r'*(len(headers)-1))
- return '\n'.join([r'\begin{table}[htbp]\centering\color{blue}\footnotesize',r'\caption{'+caption+'}',r'\label{'+label+'}',r'\begin{tabular}{'+align+'}',r'\toprule',' & '.join(headers)+r' \\',r'\midrule',*[' & '.join(map(str,r))+r' \\' for r in rs],r'\bottomrule\end{tabular}\end{table}'])+'\n'
+ return '\n'.join([r'\begin{table}[htbp]\centering\footnotesize',r'\caption{'+caption+'}',r'\label{'+label+'}',r'\begin{tabular}{'+align+'}',r'\toprule',' & '.join(headers)+r' \\',r'\midrule',*[' & '.join(map(str,r))+r' \\' for r in rs],r'\bottomrule\end{tabular}\end{table}'])+'\n'
 
 def render(out,a,regional):
  os.environ.setdefault('MPLCONFIGDIR',str(out/'.mplconfig'))
@@ -213,12 +213,12 @@ def render(out,a,regional):
  supp+=tex_table(r'All direct paired regional generated-accuracy endpoint contrasts (percentage points). Pointwise 95\% intervals; other checkpoint intervals condition on one fit. All validity and gap contrasts accompany the data.','stab:regional_pairs',['Model','Contrast','Difference',r'95\% interval'],pair,'llrr')
  (out/'followup_tables.tex').write_text(supp)
  colors=['#666666','#1765a3','#d47510','#34834b'];fig,axes=plt.subplots(1,4,figsize=(13,3.8),sharey=True)
- for ax,(m,label,k) in zip(axes,MODELS):
+ for panel,(ax,(m,label,k)) in enumerate(zip(axes,MODELS)):
   for b,c in zip(['parent','early','middle','late'],colors):
    stats=[interval(a['G6',f'{m}_{b}_K{v}','generated']) for v in [0,k]]
    y=np.array([x['estimate']*100 for x in stats]);err=np.array([[y[i]-x['ci95_low']*100 for i,x in enumerate(stats)],[x['ci95_high']*100-y[i] for i,x in enumerate(stats)]])
    ax.errorbar([0,1],y,yerr=np.maximum(err,0),marker='o',color=c,label=b.title(),capsize=3,lw=1.4)
-  ax.set_title(label+(' (3 fits/band)' if m=='llama31' else ' (1 fit/band)'),fontsize=10);ax.set_xticks([0,1],['K=0',f'K={k}']);ax.set_ylim(-3,103);ax.grid(axis='y',alpha=.2);ax.spines[['top','right']].set_visible(False)
+  ax.set_title(chr(97+panel)+'  '+label+(' (3 fits/band)' if m=='llama31' else ' (1 fit/band)'),fontsize=10);ax.set_xticks([0,1],['K=0',f'K={k}']);ax.set_ylim(-3,103);ax.grid(axis='y',alpha=.2);ax.spines[['top','right']].set_visible(False)
  axes[0].set_ylabel('Strict generated-label accuracy (%)');handles,labels=axes[0].get_legend_handles_labels();fig.legend(handles,labels,loc='lower center',ncol=4,frameon=False);fig.tight_layout(rect=[0,.10,1,1])
  fig.savefig(out/'regional_tradeoffs.pdf',metadata={'CreationDate':None,'ModDate':None});fig.savefig(out/'regional_tradeoffs.png',dpi=170);plt.close(fig)
 

@@ -1,9 +1,9 @@
 {
   "status": "passed",
   "source_pdf": "figures/revision/archive_mechanistic_readouts.pdf",
-  "source_sha256": "4c0befc616141b6447bb8f61eb498b043cc9d3a20544242616452f9a3f1ac70e",
+  "source_sha256": "db56801569b201d4bd55eca18e2b12990e1d33e754049477dbccd64959164274",
   "target_pdf": "figures/revision/final_mechanistic_readouts.pdf",
-  "target_sha256": "67cf811601bba82551af5280f4a66de3740f699160a14334c39f3a50967c9e59",
+  "target_sha256": "1d48a98ffd27439add03362158aa4c1c598eabcf11ad9a3c11093f3d660be8d1",
   "old_legend": "archived K=16",
   "new_legend": "K=16 reference",
   "original_text_origin": [
