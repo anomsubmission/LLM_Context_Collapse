@@ -1,5 +1,10 @@
 # Characterizing and mitigating the in-context cliff
 
+The permanent archive of code release **v2.0.2** is [10.5281/zenodo.25541610](https://doi.org/10.5281/zenodo.25541610).
+Cite this version DOI when reproducing the reported results. Subsequent
+manuscript DOI-citation and citation-metadata updates on `main` do not change
+the archived scientific implementation or measurements.
+
 This repository contains the current paper, supplement, measured evidence, CPU
 reproduction code and the authenticated scientific runtime. The analysis parses 53,200 final evaluations and checks 658
 estimates/confidence intervals against the independently validated analyses.
