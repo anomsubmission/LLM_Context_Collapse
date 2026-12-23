@@ -48,12 +48,16 @@ computations involved. Empirical studies document that many-shot ICL leans on
 pretraining priors~\cite{pan2023whaticllearns,wei2023largericldifferently}, can plateau
 and decline~\cite{tang2025overprompting,zhang2025moreisnotbetter}, and shows sharp
 accuracy drops at long context~\cite{zou2025manyiclbench}, while other work finds
-priors can be overridden at scale~\cite{agarwal2024manyshot,bertsch2025longicl}. A
+priors can be overridden at scale~\cite{agarwal2024manyshot,bertsch2025longicl}.
+Demonstration-driven accuracy collapse has also been reported in vision--language
+models~\cite{rostami2026context}. A
 third thread links ICL to episodic memory~\cite{jian2024icl} and contrasts in-context
 with in-weight learning~\cite{russin2025iclinweight,lampinen2025latent,xu2026memo,tiwari2026fastslow};
 a fourth builds explicit fast/slow architectures for continual learning through
 weight-importance regularization~\cite{kirkpatrick2017ewc,zenke2017si} and
-replay~\cite{lopezpaz2017gem,shin2017dgr,vandeven2020brainreplay,arani2022clser,pham2021dualnet}.
+replay~\cite{lopezpaz2017gem,shin2017dgr,vandeven2020brainreplay,arani2022clser,pham2021dualnet,rostami2023cognitively}.
+Related continual-learning approaches use task-attentive transformer expansion and
+knowledge distillation for sequential vision--language tasks~\cite{cai2023task,cai2026dynamic}.
 Together these strands motivate the question we address: how does many-shot
 degradation relate to post-training and to the efficacy of adaptation in weights?
 
@@ -335,7 +339,8 @@ mitigates the untreated decline; high-$K$ gains and low-$K$ format costs depend 
 the training objective. Neither the self-target nor reciprocal-splicing comparisons establish reliable induction of a new cliff. The hosted DeepSeek-V3.2 zero-shot cell remains unmeasured; it cannot be supplied by the separate local DeepSeek-7B experiment.
 
 The account is nonetheless constructive as a research programme. One motivation for
-continual learning is currency, because the world changes after the training cutoff.
+continual learning is adaptation to changing input distributions, including through
+stabilized representations and experience replay~\cite{rostami2024continuous}.
 The reported cliffs motivate a second question: can learning in weights stabilize
 context use when additional demonstrations reduce accuracy? A design to test pairs  the
 fast path of in-context learning with slower, replay-augmented fine-tuning, and
@@ -519,6 +524,24 @@ This research received no funding.
 The author thanks the anonymous reviewers for their constructive feedback.
 
 \bibliography{sn-bibliography}
+
+\clearpage
+\section*{Figure 1}
+\begin{center}
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{Figure 1.pdf}
+\end{center}
+
+\clearpage
+\section*{Figure 2}
+\begin{center}
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{Figure 2.pdf}
+\end{center}
+
+\clearpage
+\section*{Figure 3}
+\begin{center}
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{Figure 3.pdf}
+\end{center}
 
 \clearpage
 \section*{Figure legends}

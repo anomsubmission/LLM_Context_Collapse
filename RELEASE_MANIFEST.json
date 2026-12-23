@@ -9,7 +9,7 @@
     "Figure 3.pdf": "36bfbe24f46b315519cee84e80b5218e7b4cec9b09ddb313b51dc8694e2a77d5",
     "LICENSE": "3a6d53472a1ee4ed0354410efd8a8e336a996c7e1112da3a32d70bbce5a2314a",
     "README.md": "525fc89aa26a96389c6c37ed99a727a02ce36f38dc491c9385b5f1539543253b",
-    "article_cac.tex": "f2636a63f687b3d2107f6dedf7584181fe66f2b647ed536e7c32fe1b01237ccc",
+    "article_cac.tex": "ce40045f7c5f0a73724e4f3d97dbe236e6b94d027a86088f11a5c90209660fea",
     "code/CITATION.cff": "36cba00f6d3b474754b24b4be7d0f744695b09a4ab7c6f31ddf977ac938e2aa8",
     "code/LICENSE": "3a6d53472a1ee4ed0354410efd8a8e336a996c7e1112da3a32d70bbce5a2314a",
     "code/README.md": "72339a809bd8e28ee1db8a0b1a7559b4a93f995ab99082d7d9086e35b61b54dd",
@@ -38,7 +38,7 @@
     "code/publication/experiments.py": "fe8ebfbe61d6dcafa8d9f2f6bec0ca841b57c0974c0cc78fff6fa86d0e897ad1",
     "code/publication/generated/checkpoint_contrasts.csv": "94a64b75e24c269d69c175d2635451f4f19a347baa9502686240b2d8e3c8ca7b",
     "code/publication/generated/confusion_counts.csv": "9c71fff8769539156e4fc2efd687b82846a7c649f6690eb80fc2f545bb3ba479",
-    "code/publication/generated/document_validation.json": "48c9cac75010d0be5c401380a0608c36ce4269fc07b60e6d617cdf04997bfd7c",
+    "code/publication/generated/document_validation.json": "c1007b73131706c4564dc3bc3164db0616a19cedccd6a906571577c6711f8366",
     "code/publication/generated/followup_tables.tex": "16d16d4a7bf8341b18b909419b470265747e5132c300fb919edcdf77a3535f68",
     "code/publication/generated/paired_contrasts.csv": "a30d9cd7afd0be156188c07d7d94b4a9882ad87679b628cb77a79c42930535ae",
     "code/publication/generated/regional_contrasts.csv": "a59b4633d165a095b969853d5a221e95d76c2674a010881f4f260f9ae07baf99",
@@ -223,7 +223,7 @@
     "runtime/sources/revision/remaining_20261116/runtime/regional.py": "5b801f02d57cb48ce2efab8b472c0b1c540e345ba9ef1c192f56e00ac5f246ed",
     "runtime/sources/revision/remaining_20261116/runtime/shared.py": "6f2498132c1c6f06a0c2e583875ca916b26128b788adf4589e319aad63abbe22",
     "runtime/sources/revision/remaining_20261116/runtime/splice.py": "0fa6476a2936ae82eb0dc0f8c94a4f0767e15b3b359f2ccd18c09fe2692028c5",
-    "sn-bibliography.bib": "28fafad6d4a673a5add3848926e68fcb72a922b98f03c99eb520f7b1a5fd116d",
+    "sn-bibliography.bib": "c3c221e5e9cee1ef3823b758b5d541ed5114823dd3fe97dfb263f8ac89ef9b7a",
     "sn-jnl.cls": "afdd709e43a76c1452c8696429d428b1c35a9339de050c7ca8a9b6f32c180556",
     "sn-nature.bst": "b439002c0ffa910d56135bb2524d3c94fedc918669b0fddc930b3c8f77c1c22d",
     "supplementary_ncs.tex": "c84092d6873d7fcdc147cfac62598b3ebc6555cfb0d4a442a2058d29d3599c80"
@@ -233,6 +233,6 @@
     "doi": "10.5281/zenodo.25541610",
     "version": "v2.0.2",
     "commit": "73e35d4afc81ae6f22490f9023a0f1a35ee21f4f",
-    "note": "This working-tree inventory includes subsequent DOI-citation metadata. The archived release remains immutable."
+    "note": "This working-tree inventory includes subsequent manuscript, bibliography and DOI-citation updates. The archived release remains immutable."
   }
 }
